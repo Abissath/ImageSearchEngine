@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background: #444;
+    color: white;
+    
+}
+h1{
+    text-align: center;
+    margin: 100px auto 50px;
+    font-weight: 600;
+}
+h1 span{
+   color: orange;
+}
+form{
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    height: 80px;
+    background: red;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+}
+form input{
+    flex: 1;
+    height:100px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: aliceblue;
+    font-size: 18px;
+    padding: 0 30px;
+}
+form button{
+    padding: 0 40px;
+    height: 100%;
+    background: blue;
+    color: white;
+    font-size: 13px;
+    border: 0;
+    outline: 0;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    cursor: pointer;
+}
+::placeholder{
+    color: white;
+    font-size: 18px;
+}
+
+
+#show-more-button{
+    background:blue;
+    color: white;
+    border: 0;
+    outline: 0;
+    padding: 10px 20px;
+    border-radius: 4px;
+    margin: 10px auto 100px;
+    cursor: pointer;
+    display: none;
+    
+}
+#search-more{
+    width: 80%;
+    margin:  100px auto 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 40px;
+}
+#search-more img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+ 
+
+
+
+
+
+
+
+
+@media(max-width: 779px){
+    h1{
+       
+        font-size: 20px;
+    }
+    h1 span{
+       
+        font-size: 20px;
+        color: orange;
+    }
+    #search-more{
+        width: 100%;
+        margin:  50px 0 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-gap: none;
+    }
+    #search-more img{
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+    form{
+        width: 80%;
+        max-width: 400px;
+        margin: auto;
+        height: 80px;
+       
+    }
+    ::placeholder{
+       
+        font-size: 16px;
+    }
+    form button{
+        padding: 0 40px;
+       
+       
+    }
+    
+}
+@media(max-width: 477px){
+    h1{
+       
+        font-size: 18px;
+    }
+    h1 span{
+       
+        font-size: 18px;
+        color: orange;
+    }
+    form input{
+    
+        font-size: 13px;
+        padding: 0 15px;
+  
+    }
+    #search-more{
+        width: 100%;
+         margin:  50px auto 50px; 
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-gap: 18px;
+    }
+    #search-more img{
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 5px;
+        padding: auto;
+        
+    }
+    form{
+        width: 70%;
+        max-width: 600px;
+        /* margin:  */
+        height: 80px;
+        display: flex;
+        
+        
+        margin-left:  none; 
+        
+       
+    }
+    ::placeholder{
+       
+        font-size: 10px;
+    }
+    form button{
+        
+        margin: 0 0 0 0;
+        /* white-space: nowrap; */
+        width: 30%;
+        font-size: 13px;
+        padding: 0 20px;
+       
+    } 
+   
+    #search-box{
+        
+         width: 100%;  
+    }
+    
+} 
